@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
-<meta name="description" content="Rashid Ali builds fast, mobile-friendly websites for small businesses — clinics, restaurants, salons and shops — that turn visitors into calls, bookings and WhatsApp orders." />
+<meta name="description" content="Rashid Ali builds fast, mobile-friendly websites for small businesses — clinics, restaurants, salons and shops — plus full-stack systems with logins, databases and online shops — that turn visitors into calls, bookings and orders." />
 <link rel="icon" href="data:," />
 <title>Rashid Ali — Website Developer for Small Businesses</title>
 <style>
@@ -284,6 +284,19 @@
 
 
 
+/* Full-stack & backend */
+  .fullstack{background:var(--paper-2)}
+  .fullstack-kind{font-size:.85rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--brass);margin:0 0 10px}
+  .fullstack .service-list li:hover{background:var(--card)}
+  .stack-note{margin:22px 0 0;color:var(--muted);font-size:.94rem;max-width:44ch}
+  .stack-note strong{color:var(--ink-soft)}
+  .pricing-subhead{text-align:center;max-width:680px;margin:72px auto 40px}
+  .pricing-subhead h3{font-size:clamp(1.7rem,3.6vw,2.4rem)}
+  .pricing-subhead .lede{margin-inline:auto}
+  .price .from{color:var(--muted);font-size:.92rem;font-weight:600}
+  .addon-note{text-align:center;color:var(--ink-soft);margin:36px auto 0;max-width:68ch;font-size:.97rem}
+  .addon-note strong{color:var(--ink)}
+
 /* DEMO-OVERLAY-CSS-START */
 .demo-overlay{position:fixed;inset:0;z-index:9999;background:#0b1220;display:none;flex-direction:column}
 .demo-overlay.open{display:flex}
@@ -547,6 +560,61 @@ body.demo-open{overflow:hidden}
     </div>
   </section>
 
+  <section class="fullstack" id="fullstack">
+    <div class="wrap services-grid">
+      <div class="services-intro reveal">
+        <p class="fullstack-kind">Full-stack &amp; backend</p>
+        <h2>More than a website — a system that works for you</h2>
+        <p class="lede">When your business needs more than pages — accounts, orders, bookings and data that stays organised — I build the whole thing, front to back, and hand it over working.</p>
+        <p class="stack-note">Built with modern, reliable tools: <strong>HTML, CSS &amp; JavaScript</strong>, <strong>React / Next.js</strong> for bigger apps, and <strong>Supabase / Firebase</strong> for secure logins and databases.</p>
+      </div>
+      <ul class="service-list reveal">
+        <li>
+          <span class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3.6"/><path d="M4.5 20c1.4-3.4 4.1-5 7.5-5s6.1 1.6 7.5 5"/></svg></span>
+          <div>
+            <h3>Login &amp; user accounts</h3>
+            <p>Customers or staff sign in with their own account — so bookings, orders and member-only pages stay personal and secure.</p>
+          </div>
+        </li>
+        <li>
+          <span class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5.5" rx="7.5" ry="2.8"/><path d="M4.5 5.5v13c0 1.6 3.4 2.8 7.5 2.8s7.5-1.2 7.5-2.8v-13"/><path d="M4.5 12c0 1.6 3.4 2.8 7.5 2.8s7.5-1.2 7.5-2.8"/></svg></span>
+          <div>
+            <h3>Database that remembers</h3>
+            <p>Products, orders, bookings and customers saved safely in one place — nothing lost in notebooks, chats or spreadsheets.</p>
+          </div>
+        </li>
+        <li>
+          <span class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2.2"/><circle cx="9" cy="17" r="2.2"/></svg></span>
+          <div>
+            <h3>Admin panel you control</h3>
+            <p>Update your menu, products, prices and photos yourself from a simple dashboard — no need to call a developer for every small change.</p>
+          </div>
+        </li>
+        <li>
+          <span class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h2.2l2.3 12.2a1.6 1.6 0 0 0 1.6 1.3h8.6a1.6 1.6 0 0 0 1.6-1.3L21 8H6"/><circle cx="9.5" cy="20.4" r="1.3"/><circle cx="17.5" cy="20.4" r="1.3"/></svg></span>
+          <div>
+            <h3>Online shop &amp; e-commerce</h3>
+            <p>Product pages, a cart and checkout — orders can come straight to your WhatsApp, or customers can pay online.</p>
+          </div>
+        </li>
+        <li>
+          <span class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="16" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4M8.5 15.5l2.3 2.3 4.7-4.8"/></svg></span>
+          <div>
+            <h3>Booking &amp; smart forms</h3>
+            <p>Appointments and enquiries that land in your email or WhatsApp the moment a customer sends them — no missed leads.</p>
+          </div>
+        </li>
+        <li>
+          <span class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="4" width="17" height="7" rx="2"/><rect x="3.5" y="13" width="17" height="7" rx="2"/><path d="M7 7.5h.01M7 16.5h.01"/></svg></span>
+          <div>
+            <h3>Hosting, domain &amp; care</h3>
+            <p>Your site put live on your own domain, kept fast and updated — with help on hand when you need a change.</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
   <section class="pricing" id="pricing">
     <div class="wrap">
       <div class="pricing-head reveal">
@@ -596,6 +664,56 @@ body.demo-open{overflow:hidden}
         </article>
       </div>
       <p class="pricing-note reveal"><strong>How payment works:</strong> 50% advance (or platform milestone) to start, the rest only when your website is live and you're happy with it. Every package includes all the website files — they're yours to keep.</p>
+
+      <div class="pricing-subhead reveal">
+        <h3>Need logins, a database or a shop?</h3>
+        <p class="lede">Full-stack packages for businesses that run on their website, not just advertise on it.</p>
+      </div>
+      <div class="plans">
+        <article class="plan reveal">
+          <h3>Business System</h3>
+          <p class="for">Login, database and an admin panel — your business, organised online.</p>
+          <p class="price"><span class="from">from</span><span class="amount">$450</span><span class="per">one-time</span></p>
+          <ul>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>Customer / staff login &amp; accounts</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>Database for products, orders or bookings</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>Admin panel — update everything yourself</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>Booking &amp; enquiry forms to email / WhatsApp</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>Ready in about 7–10 days</li>
+          </ul>
+          <a class="btn btn-ghost" href="https://wa.me/923253839448?text=Hi%20Rashid%2C%20I%27m%20interested%20in%20the%20Business%20System%20%2F%20Full-stack%20package%20(from%20%24450)." target="_blank" rel="noopener">Start with Business System</a>
+        </article>
+
+        <article class="plan plan-popular reveal">
+          <span class="popular-flag">Best for growing shops</span>
+          <h3>Online Shop</h3>
+          <p class="for">Sell products online with cart, checkout and orders you can manage.</p>
+          <p class="price"><span class="from">from</span><span class="amount">$600</span><span class="per">one-time</span></p>
+          <ul>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>Product catalogue with photos &amp; prices</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>Cart &amp; checkout — WhatsApp or online payment</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>Orders saved in your database</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>Admin panel for products &amp; orders</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>Ready in about 10–14 days</li>
+          </ul>
+          <a class="btn btn-brass" href="https://wa.me/923253839448?text=Hi%20Rashid%2C%20I%27m%20interested%20in%20the%20Online%20Shop%20package%20(from%20%24600)." target="_blank" rel="noopener">Start with Online Shop</a>
+        </article>
+
+        <article class="plan reveal">
+          <h3>Care Plan</h3>
+          <p class="for">I look after your site so you can look after your business.</p>
+          <p class="price"><span class="amount">$30</span><span class="per">/ month</span></p>
+          <ul>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>Updates &amp; backups handled for you</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>Small changes — text, prices, photos</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>Hosting &amp; domain help</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>Priority support on WhatsApp</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>Cancel any time</li>
+          </ul>
+          <a class="btn btn-ghost" href="https://wa.me/923253839448?text=Hi%20Rashid%2C%20I%27m%20interested%20in%20the%20Care%20Plan%20(%2430%2Fmonth)." target="_blank" rel="noopener">Start with Care Plan</a>
+        </article>
+      </div>
+      <p class="addon-note reveal"><strong>Your data stays yours:</strong> database and hosting accounts are set up in your own name, so your customers and orders always belong to you. Final quote depends on the features you need — we confirm the full scope and price in writing before any work starts.</p>
     </div>
   </section>
 
@@ -653,19 +771,23 @@ body.demo-open{overflow:hidden}
       <div class="faq-list reveal">
         <details>
           <summary>How fast will my website be ready?<span class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span></summary>
-          <div class="answer"><p>You'll see a working preview within 2–3 days of starting. Most sites are fully live in 2–5 days depending on the package — Starter in about 2 days, Standard in 3–4, Premium in 5. The main thing that can slow us down is waiting for photos or menu details, so sending those early helps.</p></div>
+          <div class="answer"><p>You'll see a working preview within 2–3 days of starting. Most sites are fully live in 2–5 days depending on the package — Starter in about 2 days, Standard in 3–4, Premium in 5. Full-stack systems with logins and a database take about 7–10 days, and online shops 10–14. The main thing that can slow us down is waiting for photos or menu details, so sending those early helps.</p></div>
         </details>
         <details>
           <summary>Do I own my website?<span class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span></summary>
-          <div class="answer"><p>Yes — completely. At handover you receive all the website files, and I'll help you connect your own domain. There's no monthly fee to me and nothing stops working if we stop working together.</p></div>
+          <div class="answer"><p>Yes — completely. At handover you receive all the website files, and I'll help you connect your own domain. There's no required monthly fee — an optional Care Plan is there if you'd like me to handle updates — and nothing stops working if we stop working together. Database and hosting accounts are set up in your name too, so your data stays yours.</p></div>
         </details>
         <details>
           <summary>What do you need from me to start?<span class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span></summary>
           <div class="answer"><p>Just the basics: your business name, what you offer with prices, opening hours, location, and any photos you like. No photos? No problem — I can source or create quality images that fit your business, like in the demos above.</p></div>
         </details>
         <details>
+          <summary>Can you build logins, a database or an online shop?<span class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span></summary>
+          <div class="answer"><p>Yes — that's the full-stack work above. I can add customer accounts, a database for products, orders and bookings, an admin panel you control, and a full online shop with cart and checkout. Those projects start from $450, and we agree the exact features and price in writing before starting.</p></div>
+        </details>
+        <details>
           <summary>How does payment work?<span class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span></summary>
-          <div class="answer"><p>50% advance (or a platform milestone if we're working through Upwork/Fiverr) to book your slot and start, and the remaining 50% only after your website is live and you've approved it. Prices are fixed per package, so you know the total before we begin.</p></div>
+          <div class="answer"><p>50% advance (or a platform milestone if we're working through Upwork/Fiverr) to book your slot and start, and the remaining 50% only after your website is live and you've approved it. Website packages are fixed-price; full-stack and shop projects are quoted from the starting prices above once we confirm your features in writing — either way, you know the total before we begin.</p></div>
         </details>
       </div>
     </div>
